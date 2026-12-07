@@ -1,0 +1,6 @@
+{
+  "apiUrl": "/api/v1",
+  "useMockApi": true,
+  "freeShippingFrom": null,
+  "welcomeDiscountPct": null
+}
