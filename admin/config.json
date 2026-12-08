@@ -1,0 +1,7 @@
+{
+  "apiUrl": "/api/v1",
+  "useMockApi": true,
+  "keycloakUrl": "http://localhost:8180",
+  "keycloakRealm": "tiendajd",
+  "keycloakClientId": "admin-panel"
+}
