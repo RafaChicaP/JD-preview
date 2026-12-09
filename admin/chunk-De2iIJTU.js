@@ -1,1 +1,0 @@
-import{n as ge,r as me,t as G}from"./chunk-DwlcuRDE.js";import"./chunk-H4GhWrh1.js";import"./chunk-BXsqk7Qr.js";import"./main-TRXS2LIV.js";export{G as BulkPricePage};
