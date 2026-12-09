@@ -1,0 +1,1 @@
+import{r as ne,t as G}from"./chunk-uR2jpt7g.js";import"./chunk-Du4OJ-wx.js";import"./main-UCXTP46L.js";export{G as OrdersPage};

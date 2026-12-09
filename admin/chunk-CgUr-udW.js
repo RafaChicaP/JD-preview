@@ -1,1 +1,0 @@
-import{n as ne,r as oe,t as $}from"./chunk-D4U3Ua9h.js";import"./chunk-BeTBCJYo.js";import"./chunk-BmxKSflb.js";import"./main-WNHAB2AB.js";export{$ as PromotionsPage};
