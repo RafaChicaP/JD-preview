@@ -1,0 +1,1 @@
+function r(e,n){return e?/^(https?:|blob:|data:)/.test(e)?e:n?n.replace(/\/?$/,`/`)+e.replace(/^\//,``):e:``}export{r as t};
