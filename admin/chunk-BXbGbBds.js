@@ -1,1 +1,0 @@
-import{n as U,t as K}from"./chunk-DuOBhjxJ.js";import"./chunk-DcjftLdi.js";import"./chunk-YK_Et24F.js";import"./main-7BH26B34.js";export{U as CouponsPage};
